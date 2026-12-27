@@ -6,7 +6,7 @@
 
 **The pocket-sized Three.js studio for Android.**
 
-[![Project Status](https://img.shields.io/badge/status-concept%20%26%20prototype-7c3aed?style=for-the-badge)](../../)
+[![Project Status](https://img.shields.io/badge/status-active%20development-22c55e?style=for-the-badge)](../../)
 [![Platform](https://img.shields.io/badge/platform-Android-a4c639?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com)
 [![Engine](https://img.shields.io/badge/engine-Three.js-ec4899?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org)
 
@@ -196,7 +196,7 @@ QuintonJS follows Android's modern Material Design principles:
 
 ## 🛠️ Development
 
-QuintonJS is currently an early project vision and prototype. Implementation details, file specifications, and export behavior may change as the studio evolves.
+QuintonJS is an active project. Implementation details, file specifications, and export behavior may change as the studio evolves.
 
 ```bash
 git clone https://github.com/tielbirb/QuintonJS.git
